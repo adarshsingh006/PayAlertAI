@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">PayAlert AI</string>
+    <string name="result_placeholder">Results will appear here.</string>
+    <string name="graphite_check_heading">Check before you Pay</string>
+    <string name="graphite_result_placeholder">⌕\nResults will appear here.</string>
+</resources>
